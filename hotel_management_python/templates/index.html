@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero"><div><h1>Welcome to StayEase Hotel</h1><p>Simple, modern and user-friendly Hotel Management System.</p><a class="btn" href="{{ url_for('rooms') }}">Explore Rooms</a></div></section>
+<section class="container"><h2>Our Features</h2><div class="grid">
+<div class="card"><span>🛏️</span><h3>Comfortable Rooms</h3><p>Choose from Standard, Deluxe, Suite and Family rooms.</p></div>
+<div class="card"><span>📅</span><h3>Easy Booking</h3><p>Book your preferred room quickly and easily.</p></div>
+<div class="card"><span>👤</span><h3>Customer Account</h3><p>Register, login and check your booking history.</p></div>
+</div></section>
+{% endblock %}

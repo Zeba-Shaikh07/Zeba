@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<section class="container"><h2>My Bookings</h2><table><tr><th>Room</th><th>Dates</th><th>Guests</th><th>Status</th></tr>
+{% for b in bookings %}<tr><td>{{b.room_type}} ({{b.room_no}})</td><td>{{b.checkin}} → {{b.checkout}}</td><td>{{b.guests}}</td><td>{{b.status}}</td></tr>
+{% else %}<tr><td colspan="4">No bookings yet.</td></tr>{% endfor %}</table></section>
+{% endblock %}

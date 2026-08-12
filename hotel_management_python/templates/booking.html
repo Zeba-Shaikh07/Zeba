@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block content %}
+<div class="form"><h2>Book {{room.room_type}}</h2><p>Room {{room.room_no}} • ₹{{room.price}} / night</p>
+<form method="post"><label>Check-in</label><input type="date" name="checkin" required>
+<label>Check-out</label><input type="date" name="checkout" required>
+<label>Guests</label><input type="number" name="guests" min="1" max="10" value="1" required>
+<button class="btn">Confirm Booking</button></form></div>
+{% endblock %}

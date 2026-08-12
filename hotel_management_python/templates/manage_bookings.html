@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<section class="container"><h2>Manage Bookings</h2><table><tr><th>Customer</th><th>Room</th><th>Dates</th><th>Guests</th><th>Status</th><th>Action</th></tr>
+{% for b in bookings %}<tr><td>{{b.name}}<br>{{b.email}}</td><td>{{b.room_type}} ({{b.room_no}})</td><td>{{b.checkin}} → {{b.checkout}}</td><td>{{b.guests}}</td><td>{{b.status}}</td><td><a href="{{url_for('update_booking',booking_id=b.id,status='Confirmed')}}">Confirm</a> | <a href="{{url_for('update_booking',booking_id=b.id,status='Cancelled')}}">Cancel</a></td></tr>
+{% else %}<tr><td colspan="6">No bookings.</td></tr>{% endfor %}</table></section>
+{% endblock %}

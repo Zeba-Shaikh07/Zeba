@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<section class="container"><div class="top"><div><h2>Admin Dashboard</h2><p>Manage hotel rooms and bookings.</p></div><a href="{{url_for('admin_logout')}}">Admin Logout</a></div>
+<div class="stats"><div>Rooms<strong>{{stats.rooms}}</strong></div><div>Customers<strong>{{stats.users}}</strong></div><div>Bookings<strong>{{stats.bookings}}</strong></div></div>
+<div class="actions"><a class="btn" href="{{url_for('manage_rooms')}}">Manage Rooms</a><a class="btn" href="{{url_for('manage_bookings')}}">Manage Bookings</a></div></section>
+{% endblock %}

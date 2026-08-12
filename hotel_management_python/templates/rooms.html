@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block content %}
+<section class="container"><h2>Available Rooms</h2><div class="grid">
+{% for room in rooms %}
+<div class="card room"><div class="roomicon">🛏️</div><h3>{{room.room_type}}</h3><p>Room No: {{room.room_no}}</p><p>{{room.description}}</p><strong>₹{{"%.2f"|format(room.price)}} / night</strong><br>
+{% if room.status=="Available" %}<a class="btn" href="{{url_for('booking',room_id=room.id)}}">Book Now</a>{% else %}<span class="badge">{{room.status}}</span>{% endif %}</div>
+{% endfor %}</div></section>
+{% endblock %}
